@@ -7,14 +7,21 @@
 \documentclass[11pt]{article} % fontsize 10pt/11pt/12pt
 
 \usepackage[margin=1in, a4paper]{geometry}
+\usepackage{stix2}
 \setcounter{secnumdepth}{0} % remove section numbering
 \usepackage{titlesec}
 \titlespacing{\subsection}{0pt}{*0}{*0} % remove vertical spacing above and below
 \titlespacing{\subsubsection}{0pt}{*0}{*0}
-\titleformat{\section}{\large\bfseries\uppercase}{}{}{}[\titlerule]
+\titleformat{\section}{\large\bfseries\scshape}{}{}{}[\titlerule]
 \titleformat*{\subsubsection}{\large\itshape}
 \usepackage{enumitem}
 \setlist[itemize]{noitemsep,left=0pt .. \parindent}
+\newlist{cvitemize}{itemize}{1}
+\setlist[cvitemize]{noitemsep,left=0pt .. \parindent,topsep=0pt,label=\labelitemi}
+\usepackage{fontawesome5}
+\newcommand{\cvline}[2]{%
+	\par\noindent\begin{minipage}[t]{0.72\linewidth}\raggedright #1\end{minipage}\hfill\begin{minipage}[t]{0.26\linewidth}\raggedleft #2\end{minipage}\par%
+}
 \pagestyle{empty} % remove page number
 \pdfgentounicode=1
 
@@ -23,7 +30,7 @@
 
 \begin{center}
 	\begin{minipage}{0.5\textwidth}
-		{\Huge\bfseries
+		{\Huge\bfseries\scshape
 			Anna Butler
 		}
 	\end{minipage} \hfill
@@ -31,127 +38,129 @@
 		\raggedleft
 		Cincinnati, OH \\
 		(513) 687-2309 \\
-		annaoliverio1998@gmail.com
+		annaoliverio1998@gmail.com \\
+		linkedin.com/in/annapatriziabutler
 	\end{minipage}
 \end{center}
 
 \section{Education}
 %=================%
-\subsection{University of Cincinnati, Cincinnati, OH \hfill May 2025}
-\begin{itemize}
-	\item Master of Science in Physiology % Is this correct?
+\cvline{\textbf{University of Cincinnati}}{\faCalendar*\ May 2025}
+\cvline{\textit{Master of Science in Physiology}}{\faMapMarker*\ Cincinnati, OH} % Is this the correct degree title?
+\begin{cvitemize}
 	\item GPA: 4.00 on a 4.00 scale
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Thomas More University, Crestview Hills, KY \hfill May 2021}
-\begin{itemize}
-	\item Bachelor of Science in Biology
+\cvline{\textbf{Thomas More University}}{\faCalendar*\ May 2021}
+\cvline{\textit{Bachelor of Science in Biology}}{\faMapMarker*\ Crestview Hills, KY}
+\begin{cvitemize}
 	\item Concentration: Cellular and Molecular Biology
 	\item Minor: Chemistry
 	\item GPA: 4.00 on a 4.00 scale
-\end{itemize}
+\end{cvitemize}
 
 \section{Research Experience}
 %=================%
-\subsection{Student Research Assistant, Cincinnati, OH \hfill May 2024 -- May 2025}
-\subsubsection{Dr.\ Nathan Salomonis, Biomedical Informatics Lab, Cincinnati Children's Hospital}
-\begin{itemize}
+\cvline{\textbf{Cincinnati Children's Hospital}}{\faCalendar*\ May 2024 -- May 2025}
+\cvline{\textit{Student Research Assistant}}{\faMapMarker*\ Cincinnati, OH}
+\cvline{\textit{Biomedical Informatics Lab with Dr.~Nathan~Salomonis}}{}
+\begin{cvitemize}
 	\item Built expertise in sourcing, processing, and analyzing RNA-seq and proteomic datasets from GEO, SRA, PRIDE, and TCGA
 	\item Independently learned the Splicing NeoAntigen Finder (SNAF) software to predict potential neoantigen candidates for AML and MDS sourced from alternative splicing events
 	\item Validated 29 potential novel neoantigens for AML and MDS in silico by locating mass spectra matches within patient and cell culture proteomic datasets
-\end{itemize}
+\end{cvitemize}
 
-\subsection{National Institute of Health Postbaccalaureate Fellow, Rockville, MD \hfill Aug 2021 -- Jun 2023}
-\subsubsection{Dr.\ George Kunos, Lab of Physiological Studies, National Institute of Alcohol Abuse and Alcoholism}
-\begin{itemize}
+\cvline{\textbf{National Institutes of Health}}{\faCalendar*\ Aug 2021 -- Jun 2023}
+\cvline{\textit{Postbaccalaureate Fellow}}{\faMapMarker*\ Rockville, MD}
+\cvline{\textit{Lab of Physiological Studies with Dr.~George~Kunos}}{}
+\begin{cvitemize}
 	\item Investigated the role of adipose and liver CB1 expression in mouse obesity development
 	\item Genotyped and monitored weights for mouse models of obesity
 	\item Assessed CB1 expression levels and obesity markers in mouse adipose and liver tissue via western blotting, ELISA, and RT-qPCR
 	\item Collaborated in troubleshooting RNAscope technology for a side project focused on the detection of CB1 and ghrelin receptors in nodose ganglion sensory nerve tissue
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Undergraduate Research Training Program (UREP), Newport, KY \hfill Sep 2019 -- Apr 2021}
-\subsubsection{Wood Hudson Cancer Research Laboratory}
-\begin{itemize}
+\cvline{\textbf{Wood Hudson Cancer Research Laboratory}}{\faCalendar*\ Sep 2019 -- Apr 2021}
+\cvline{\textit{Undergraduate Research Training Program (UREP)}}{\faMapMarker*\ Newport, KY}
+\begin{cvitemize}
 	\item Explored the relationship of serine biosynthesis pathway upregulation and breast cancer progression and development
 	\item Determined optimal antibody concentration for immunohistochemical detection of serine biosynthesis pathway component, PSPH, in breast cancer surgical specimens
 	\item Assigned breast cancer progression stage of surgical specimens with a board-certified pathologist
 	\item Designed breast cancer cell culture study focused on inhibition of serine biosynthesis pathway component, PHGDH
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Summer 2020 Virtual UREP, Newport, KY \hfill May 2020 -- Aug 2020}
-\subsubsection{Wood Hudson Cancer Research Laboratory}
-\begin{itemize}
+\cvline{\textbf{Wood Hudson Cancer Research Laboratory}}{\faCalendar*\ May 2020 -- Aug 2020}
+\cvline{\textit{Summer 2020 Virtual UREP}}{\faMapMarker*\ Newport, KY}
+\begin{cvitemize}
 	\item Composed a grant proposal in response to the NCI's 2020 Provocative Question 1 related to causes of increase in early-onset colorectal cancers (CRCs)
-	\item Virtually presented to peers and program directors my grant proposal focused on a study of the gut microbiome of CRC versus obese patients
 	\item Presented my grant proposal focusing on a study of the gut microbiome of CRC versus obese patients
 	\item Participated in weekly journal club discussions and cancer-related seminars given by guest speakers from various domains including medicine, academia, and industry
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Summer Undergraduate Research Fellowship (SURF), Cincinnati, OH \hfill May 2019 -- Aug 2019}
-\subsubsection{University of Cincinnati}
-\begin{itemize}
+\cvline{\textbf{University of Cincinnati}}{\faCalendar*\ May 2019 -- Aug 2019}
+\cvline{\textit{Summer Undergraduate Research Fellowship (SURF)}}{\faMapMarker*\ Cincinnati, OH}
+\begin{cvitemize}
 	\item Involved in the study of the effects of head and neck cancer exosomes on peripheral blood T-cell motility
 	\item Responsible for maintaining healthy gingival cell cultures and head and neck cancer cell cultures
 	\item Isolated exosome extracellular vesicles released into the culture media via differential ultracentrifugation
 	\item Verified presence of exosomes from extracts with results from transmission electron microscopy, western blotting, and nanoparticle tracking analysis
 	\item Created a poster and presented work in the SURF poster day
-\end{itemize}
+\end{cvitemize}
 
 \section{Related Work Experience}
 %=================%
-\subsection{Clinical Project Coordinator, Cincinnati, OH \hfill Jun 2025 -- Present}
-\subsubsection{Medpace, Inc.}
-\begin{itemize}
+\cvline{\textbf{Medpace, Inc.}}{\faCalendar*\ Jun 2025 -- Present}
+\cvline{\textit{Clinical Project Coordinator}}{\faMapMarker*\ Cincinnati, OH}
+\begin{cvitemize}
 	\item Supported clinical operations team in documenting and orchestrating clinical studies
 	\item Managed clinical site feasibility and patient/site study materials
 	\item Organized team meetings and tracked study progress
 	\item Fostered relationships with team members and ensured timelines and deliverables were met
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Teaching Assistant, Biomedical Science Statistics, Cincinnati, OH \hfill Jan 2025 -- May 2025}
-\subsubsection{University of Cincinnati College of Medicine}
-\begin{itemize}
+\cvline{\textbf{University of Cincinnati College of Medicine}}{\faCalendar*\ Jan 2025 -- May 2025}
+\cvline{\textit{Teaching Assistant, Biomedical Science Statistics}}{\faMapMarker*\ Cincinnati, OH}
+\begin{cvitemize}
 	\item Co-led weekly statistics workshops and recitations
 	\item Assessed and reported student progress to the course director
 	\item Anticipated and addressed additional student questions in office hour sessions
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Math and Physics Tutor, Crestview Hills, KY \hfill Sep 2018 -- Apr 2021}
-\subsubsection{Thomas More University}
-\begin{itemize}
+\cvline{\textbf{Thomas More University}}{\faCalendar*\ Sep 2018 -- Apr 2021}
+\cvline{\textit{Math and Physics Tutor}}{\faMapMarker*\ Crestview Hills, KY}
+\begin{cvitemize}
 	\item Assisted fellow students in the following subjects: algebra, basic calculus, and statistics
 	\item Led both group and one-on-one review sessions with students
 	\item Customized explanations, demonstrations, and study advice to the needs of each student
-\end{itemize}
+\end{cvitemize}
 
 \section{Extracurricular / Volunteer Activities}
 %=================%
-\subsection{Flute Player, Rockville, MD \hfill Sep 2021 -- Jun 2023}
-\subsubsection{Rockville Concert Band}
-\begin{itemize}
+\cvline{\textbf{Rockville Concert Band}}{\faCalendar*\ Sep 2021 -- Jun 2023}
+\cvline{\textit{Flute Player}}{\faMapMarker*\ Rockville, MD}
+\begin{cvitemize}
 	\item Served the local community through performances like the Rockville Memorial Day Ceremony
 	\item Developed a sense of fellowship with other members of the band
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Student Representative, Crestview Hills, KY \hfill Jan 2021 -- Mar 2021}
-\subsubsection{Thomas More University Biology Department Search Committee}
-\begin{itemize}
+\cvline{\textbf{Thomas More Biology Department Search Committee}}{\faCalendar*\ Jan 2021 -- Mar 2021}
+\cvline{\textit{Student Representative}}{\faMapMarker*\ Crestview Hills, KY}
+\begin{cvitemize}
 	\item Represented the student perspective in the process of hiring a biology assistant professor
 	\item Attended committee meetings and interviews with the applicants
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Club Member, Crestview Hills, KY \hfill Aug 2019 -- Mar 2020}
-\subsubsection{Thomas More University Crochet and Knit Club}
-\begin{itemize}
+\cvline{\textbf{Thomas More Crochet and Knit Club}}{\faCalendar*\ Aug 2019 -- Mar 2020}
+\cvline{\textit{Club Member}}{\faMapMarker*\ Crestview Hills, KY}
+\begin{cvitemize}
 	\item Participated in crocheting nests for animals rescued from the Australian wildfires
-\end{itemize}
+\end{cvitemize}
 
-\subsection{Flute Player, Crestview Hills, KY \hfill Jul 2017 -- Apr 2021}
-\subsubsection{Thomas More Marching and Concert Band}
-\begin{itemize}
+\cvline{\textbf{Thomas More Marching and Concert Band}}{\faCalendar*\ Jul 2017 -- Apr 2021}
+\cvline{\textit{Flute Player}}{\faMapMarker*\ Crestview Hills, KY}
+\begin{cvitemize}
 	\item Worked with fellow musicians to march and perform in sync
-\end{itemize}
+\end{cvitemize}
 
 \section{Awards and Honors}
 %===============================%
@@ -167,22 +176,35 @@
 \section{Publications}
 %===============================%
 \begin{enumerate}[label=\null, left=0pt..0pt, itemsep=6pt]
-	\item Liu B.\,D., Akbar R., \textbf{Oliverio A.}, Thapa K., Wang X., \& Fan G.\,C. Bacterial Extracellular Vesicles in the Regulation of Inflammatory Response and Host-Microbe Interactions. \textit{Shock (Augusta, Ga.)}, 10.1097/SHK.0000000000002252. Advance online publication. \hfill Oct 2023
-	\item Dvor\'acsk\'o S., Herrerias A., \textbf{Oliverio A.}, Bhattacharjee P., Pommerolle L., Liu Z., Feng D., Lee Y.\,S., Hassan S.\,A., Godlewski G., et al. Cannabinoformins: Designing Biguanide-Embedded, Orally Available, Peripherally Selective Cannabinoid-1 Receptor Antagonists for Metabolic Syndrome Disorders. \textit{J. Med. Chem.}, 66(17), 11985--12004. \hfill Aug 2023
+	\item Liu B.\,D., Akbar R., \textbf{Oliverio A.}, Thapa K., Wang X., \& Fan G.\,C. Bacterial Extracellular Vesicles in the Regulation of Inflammatory Response and Host-Microbe Interactions. \textit{Shock (Augusta, Ga.)}, 10.1097/SHK.0000000000002252. Advance online publication.% \hfill Oct 2023
+	\item Dvor\'acsk\'o S., Herrerias A., \textbf{Oliverio A.}, Bhattacharjee P., Pommerolle L., Liu Z., Feng D., Lee Y.\,S., Hassan S.\,A., Godlewski G., et al. Cannabinoformins: Designing Biguanide-Embedded, Orally Available, Peripherally Selective Cannabinoid-1 Receptor Antagonists for Metabolic Syndrome Disorders. \textit{J. Med. Chem.}, 66(17), 11985--12004.% \hfill Aug 2023
 \end{enumerate}
 
 \section{Poster Presentations}
 %===============================%
-\begin{enumerate}[label=\null, left=0pt..0pt, itemsep=6pt]
-	\item National Institute of Alcohol Abuse and Alcoholism Trainee Research Day \hfill Jun 2023 \\
-	The role of CB1R on hepatocytes in mediating the antisteatotic effect of peripheral CB1R blockade
-	\item National Institute of Health Postbaccalaureate Poster Day \hfill Apr 2022, Apr 2023 \\
-	Investigating the role of adipocyte endocannabinoid receptor 1 (CB1) in development of obesity via generation of Adipo-Cnr1-KI mouse model
-	\item American Assoc.\ for Cancer Research Undergraduate Caucus and Poster Competition \hfill May 2021 \\
-	Phosphoserine phosphatase (PSPH) expression and breast cancer progression in women
-	\item Tri-Beta Biological Honor Society North East-4 Regional Research Conference \hfill Apr 2021 \\
-	Impact of head and neck cancer exosomes on CD8+ T cell function and motility
-\end{enumerate}
+\cvline{\textbf{National Institute on Alcohol Abuse and Alcoholism}}{\faCalendar*\ Jun 2023}
+\cvline{\textit{Trainee Research Day}}{}
+\begin{cvitemize}
+	\item The role of CB1R on hepatocytes in mediating the antisteatotic effect of peripheral CB1R blockade
+\end{cvitemize}
+
+\cvline{\textbf{National Institutes of Health}}{\faCalendar*\ Apr 2022, Apr 2023}
+\cvline{\textit{Postbaccalaureate Poster Day}}{}
+\begin{cvitemize}
+	\item Investigating the role of adipocyte endocannabinoid receptor 1 (CB1) in development of obesity via generation of Adipo-Cnr1-KI mouse model
+\end{cvitemize}
+
+\cvline{\textbf{American Assoc.\ for Cancer Research}}{\faCalendar*\ May 2021}
+\cvline{\textit{Undergraduate Caucus and Poster Competition}}{}
+\begin{cvitemize}
+	\item Phosphoserine phosphatase (PSPH) expression and breast cancer progression in women
+\end{cvitemize}
+
+\cvline{\textbf{Tri-Beta Biological Honor Society}}{\faCalendar*\ Apr 2021}
+\cvline{\textit{North East-4 Regional Research Conference}}{}
+\begin{cvitemize}
+	\item Impact of head and neck cancer exosomes on CD8+ T cell function and motility
+\end{cvitemize}
 
 \section{Skills and Experience}
 %===========================%
